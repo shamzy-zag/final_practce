@@ -1,1 +1,2 @@
 Documantation
+fixed documantation typos
